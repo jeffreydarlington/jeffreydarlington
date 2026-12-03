@@ -1,6 +1,23 @@
 # Hi, I'm Tamaramieka Jeffrey Darlington 👋
 
-I'm a self-taught developer with a background spanning **software development, data engineering, data analytics, and hardware design**. I'm a Technical Consultant / Data Engineer trainee and a certified Junior Data Analyst (NPower Canada + IBM). I'm currently deepening my Java and systems skills while building toward a career in **cybersecurity**.
+# Hi, I'm Jeffrey Darlington 👋
+
+I'm a software developer focused on building backend systems, data-driven applications, and practical software solutions.
+
+I work with **Java, Python, C++, SQL, and JavaScript**, with an interest in backend engineering, data engineering, and system design.
+
+### What I'm working on
+- Building REST APIs and backend applications with Java and Spring Boot.
+- Developing database-driven applications using PostgreSQL and SQL.
+- Exploring data engineering, ETL pipelines, and data processing with Python.
+- Strengthening my understanding of computer architecture, algorithms, and software design.
+
+### Featured Projects
+- **CPU Simulator:** A C++ educational processor simulator featuring registers, memory, and instruction execution.
+- **LedgerFlow:** A banking-style ledger application focused on transaction integrity, backend architecture, and database design.
+- **Data Analytics Projects:** SQL and Python projects focused on data exploration, analysis, and visualization.
+
+I'm continuously developing my engineering skills through hands-on projects, technical problem-solving, and deliberate practice.
 
 - 🔭 Currently focused on Java (OOP, JVM internals, Streams & Lambdas, Maven), Linux, and networking fundamentals
 - 🛡️ Building a cybersecurity foundation: Linux, networking, Bash, and security fundamentals
