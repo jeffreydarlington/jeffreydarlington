@@ -1,21 +1,14 @@
 # Hi, I'm Tamaramieka Jeffrey Darlington 👋
 
-I'm a self-taught developer with a background spanning software development, data engineering, and hardware design. I'm currently deepening my Java and enterprise development skills while building toward long-term goals in tech and health.
-
-- 🔭 Currently focused on Java — OOP, JVM internals, Streams & Lambdas, Maven
-- 📚 Always reading — currently working through *Crime and Punishment*, *Psycho-Cybernetics*, and *Let Them Theory* concurrently
-- 🎯 Long-term: building something at the intersection of tech
-
-## 🌐 My Site
-[![Website](https://img.shields.io/badge/Website-Visit-blue?style=for-the-badge)](https://jeffreydarlington.github.io/)
-# Hi, I'm Tamaramieka Jeffrey Darlington 👋
-
 I'm a self-taught developer with a background spanning **software development, data engineering, data analytics, and hardware design**. I'm a Technical Consultant / Data Engineer trainee and a certified Junior Data Analyst (NPower Canada + IBM). I'm currently deepening my Java and systems skills while building toward a career in **cybersecurity**.
 
 - 🔭 Currently focused on Java (OOP, JVM internals, Streams & Lambdas, Maven), Linux, and networking fundamentals
 - 🛡️ Building a cybersecurity foundation: Linux, networking, Bash, and security fundamentals
 - 📚 Always reading — currently working through *Crime and Punishment*, *Psycho-Cybernetics*, and *Let Them Theory*
 - 🎯 Long-term: building something at the intersection of tech and health
+
+## 🌐 My Site
+[![Website](https://img.shields.io/badge/Website-Visit-blue?style=for-the-badge)](https://jeffreydarlington.github.io/)
 
 [![Resume](https://img.shields.io/badge/📄_RESUME-View-0A66C2?style=for-the-badge)](https://github.com/jeffreydarlington/Resume-CV)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-007EC6?style=for-the-badge)](https://jeffreydarlington.github.io/)
