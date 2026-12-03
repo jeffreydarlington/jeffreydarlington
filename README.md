@@ -157,7 +157,8 @@ I'm a self-taught developer with a background spanning **software development, d
 - **Junior Data Analyst Program**, NPower Canada (Oct 2025 – Jan 2026)
 - **General Arts Certificate, Web Development**, Seneca Polytechnic (2024)
 
-📄 Full details in my [resume](https://github.com/jeffreydarlington/jeffreydarlington/blob/main/Resume.pdf).
+📄 Full details in my [![Resume](https://img.shields.io/badge/📄_RESUME-View-0A66C2?style=for-the-badge)](https://github.com/jeffreydarlington/Resume-CV).
+
 
 ---
 
