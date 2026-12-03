@@ -136,16 +136,7 @@ I'm a self-taught developer with a background spanning **software development, d
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=jeffreydarlington&show_icons=true&theme=radical&hide_border=true" />
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeffreydarlington&layout=compact&theme=radical&hide_border=true" />
-</p>
-
-<p align="center">
   <img alt="GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=jeffreydarlington&theme=radical&hide_border=true" />
-</p>
-
-<p align="center">
-  <img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=jeffreydarlington&theme=radical&no-frame=true&row=1&column=7" />
 </p>
 
 ---
