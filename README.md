@@ -17,7 +17,7 @@ I'm a self-taught developer with a background spanning **software development, d
 - 📚 Always reading — currently working through *Crime and Punishment*, *Psycho-Cybernetics*, and *Let Them Theory*
 - 🎯 Long-term: building something at the intersection of tech and health
 
-[![Resume](https://img.shields.io/badge/📄_RESUME-View-0A66C2?style=for-the-badge)]([[https://github.com/jeffreydarlington/jeffreydarlington/blob/main/Resume.pdf](https://github.com/jeffreydarlington/Resume-CV)](https://github.com/jeffreydarlington/Resume-CV))
+[![Resume](https://img.shields.io/badge/📄_RESUME-View-0A66C2?style=for-the-badge)](https://github.com/jeffreydarlington/Resume-CV)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-007EC6?style=for-the-badge)](https://jeffreydarlington.github.io/)
 
 ---
