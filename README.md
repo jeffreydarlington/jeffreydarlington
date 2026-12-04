@@ -1,7 +1,5 @@
 # Hi, I'm Tamaramieka Jeffrey Darlington 👋
 
-# Hi, I'm Jeffrey Darlington 👋
-
 I'm a software developer focused on building backend systems, data-driven applications, and practical software solutions.
 
 I work with **Java, Python, C++, SQL, and JavaScript**, with an interest in backend engineering, data engineering, and system design.
