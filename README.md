@@ -25,8 +25,6 @@ I'm continuously developing my engineering skills through hands-on projects, tec
 - 🎯 Long-term: building something at the intersection of tech and health
 
 ## 🌐 My Site
-[![Website](https://img.shields.io/badge/Website-Visit-blue?style=for-the-badge)](https://jeffreydarlington.github.io/)
-
 [![Resume](https://img.shields.io/badge/📄_RESUME-View-0A66C2?style=for-the-badge)](https://github.com/jeffreydarlington/Resume-CV)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-007EC6?style=for-the-badge)](https://jeffreydarlington.github.io/)
 
